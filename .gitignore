@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Model files
+models/*.keras
+models/*.h5
+models/*.pb
+models/checkpoints/
+models/training_history.png
+
+# Dataset (optional - uncomment if you don't want to track dataset)
+# dataset/real_faces/
+# dataset/ai_faces/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+static/uploads/
+
+# Logs
+*.log
+
